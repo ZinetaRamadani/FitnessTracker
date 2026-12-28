@@ -1,0 +1,14 @@
+## Build output
+bin/
+obj/
+publish/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Local databases / exports
+*.db
+*.db-shm
+*.db-wal
